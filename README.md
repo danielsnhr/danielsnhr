@@ -5,7 +5,6 @@
 - I turn raw data into reporting-ready models and business insights, with 5+ years in commercial analytics and airline operations
 - Background in Machine Learning & AI (College LaSalle, Montréal) and Economics (University of Colima, Mexico)
 - Currently exploring data engineering and agentic AI
-- Montréal, QC.
 - English, French, Spanish 
 
 ## ⭐ Top 3 Featured Projects
